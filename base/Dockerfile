@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/hassio-addons/base:21.1.0
+ARG BUILD_FROM=ghcr.io/hassio-addons/base:22.0.1
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
 
@@ -21,27 +21,27 @@ RUN \
         dpkg-dev=1.23.7-r0 \
         dpkg=1.23.7-r0 \
         expat-dev=2.11.0-r0 \
-        findutils=4.10.0-r1 \
-        gcc=15.2.0-r5 \
+        findutils=4.11.0-r2 \
+        gcc=15.2.0-r9 \
         gdbm-dev=1.26-r0 \
         libffi-dev=3.8.3-r0 \
         libnsl-dev=2.0.1-r2 \
         libtirpc-dev=1.3.5-r1 \
-        linux-headers=7.0.0-r1 \
+        linux-headers=7.2.1-r0 \
         make=4.4.1-r4 \
-        musl-dev=1.2.6-r3 \
-        ncurses-dev=6.6_p20260516-r0 \
+        musl-dev=1.2.6-r9 \
+        ncurses-dev=6.6_p20261114-r0 \
         openssl-dev=3.5.10-r0 \
-        pax-utils=1.3.9-r1 \
+        pax-utils=1.3.11-r0 \
         readline-dev=8.3.3-r1 \
         sqlite-dev=3.54.1-r1 \
         tar=1.35-r5 \
-        tcl-dev=8.6.17-r1 \
-        tk-dev=8.6.17-r1 \
-        tk=8.6.17-r1 \
-        util-linux-dev=2.42.3-r1 \
+        tcl-dev=8.6.18-r0 \
+        tk-dev=8.6.18-r0 \
+        tk=8.6.18-r0 \
+        util-linux-dev=2.42.4-r3 \
         xz-dev=5.8.5-r0 \
-        xz=5.8.4-r0 \
+        xz=5.8.5-r0 \
         zlib-dev=1.4-r0 \
         zstd-dev=1.6.0-r1 \
     \
