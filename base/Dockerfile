@@ -34,7 +34,7 @@ RUN \
         openssl-dev=3.5.10-r0 \
         pax-utils=1.3.11-r0 \
         readline-dev=8.3.3-r1 \
-        sqlite-dev=3.54.1-r1 \
+        sqlite-dev=3.54.1-r2 \
         tar=1.35-r5 \
         tcl-dev=8.6.18-r0 \
         tk-dev=8.6.18-r0 \
