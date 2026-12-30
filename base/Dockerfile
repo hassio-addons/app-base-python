@@ -9,7 +9,7 @@ ENV PATH="/usr/local/bin:$PATH"
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # Install base system
-ARG PYTHON_VERSION="v3.15.2"
+ARG PYTHON_VERSION="v3.15.3"
 ARG PYTHON_SHA256="8b5536d280142ecf6cdfe15d12a21ba1c65e300bbf7b28a8d0cdb849575797de"
 ARG PYTHON_PIP_VERSION="26.3"
 ARG PYTHON_SETUPTOOLS_VERSION="84.2.1"
